@@ -6,5 +6,5 @@
 - Add positive and negative tests together.
 - Use named constants for every nontrivial numeric value.
 - Do not add durable sibling-path dependencies. Pin external repositories to immutable Git revisions.
-- Use native `cairn/` lifecycle packages and validate every changed package.
+- Use native `.cairn/` lifecycle packages and validate every changed package.
 - Do not push unless the user explicitly requests it.
